@@ -1,10 +1,10 @@
 {
-  "versionCode": 124,
-  "versionName": "1.0.0-build124",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build124-32bit.apk",
-  "sha256": "3e39d4f3be690bc8063508e863b133f9b1ce9314188a92ad2e74d9aa6ed9ce05",
-  "size": 24999198,
-  "notes": "إصلاح إضافة الإضافات من صفحة الحساب بروابط منسوخة من تليجرام، ورسالة أوضح عند حجب الإضافة.",
+  "versionCode": 125,
+  "versionName": "1.0.0-build125",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build125-32bit.apk",
+  "sha256": "8a346ffacc429a2067acc9180be20d862d8dc75a8c2a3bf762454e4f1c0f24cf",
+  "size": 25001802,
+  "notes": "إصلاح إضافة سيرفرات M3U بروابط التوكن المنسوخة من تليجرام، واسم السيرفر في الشاشة الرئيسية صار أول حرف في دائرة رمادية.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
