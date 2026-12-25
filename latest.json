@@ -1,10 +1,10 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.0-build126",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build126-32bit.apk",
-  "sha256": "0470238f8a1a5e11549f5b6d62b58246c78c36b5d7b1270e4d5648a89d3cdb5a",
-  "size": 25031398,
-  "notes": "القنوات المباشرة: تنقل أسرع بالريموت (أول القائمة وآخرها، وتسريع عند الإمساك)، وخط إنجليزي أوضح، وبلا قفز بين الفئات. صوت من قناة أخرى: كل القنوات وضبط تلقائي. توقيت الدليل يُضبط تلقائيًا، وبحث أشمل عن قنوات المباريات.",
+  "versionCode": 127,
+  "versionName": "1.0.0-build127",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build127-32bit.apk",
+  "sha256": "ec586f9ed888a57e60bca05ab1ed468b8e12e12b5ed473d381d75b05ddbb1de6",
+  "size": 25050926,
+  "notes": "صوت من قناة أخرى: أزرار ضبط أوضح بالكلام بدل الأرقام، مع حالة الضبط التلقائي. والفئة المقفولة المدموجة في فئة مفتوحة لا تظهر إلا بعد الرمز.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
