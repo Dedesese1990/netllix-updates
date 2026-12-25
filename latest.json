@@ -1,10 +1,10 @@
 {
-  "versionCode": 125,
-  "versionName": "1.0.0-build125",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build125-32bit.apk",
-  "sha256": "8a346ffacc429a2067acc9180be20d862d8dc75a8c2a3bf762454e4f1c0f24cf",
-  "size": 25001802,
-  "notes": "إصلاح إضافة سيرفرات M3U بروابط التوكن المنسوخة من تليجرام، واسم السيرفر في الشاشة الرئيسية صار أول حرف في دائرة رمادية.",
+  "versionCode": 126,
+  "versionName": "1.0.0-build126",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build126-32bit.apk",
+  "sha256": "0470238f8a1a5e11549f5b6d62b58246c78c36b5d7b1270e4d5648a89d3cdb5a",
+  "size": 25031398,
+  "notes": "القنوات المباشرة: تنقل أسرع بالريموت (أول القائمة وآخرها، وتسريع عند الإمساك)، وخط إنجليزي أوضح، وبلا قفز بين الفئات. صوت من قناة أخرى: كل القنوات وضبط تلقائي. توقيت الدليل يُضبط تلقائيًا، وبحث أشمل عن قنوات المباريات.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
