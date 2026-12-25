@@ -1,10 +1,10 @@
 {
-  "versionCode": 127,
-  "versionName": "1.0.0-build127",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build127-32bit.apk",
-  "sha256": "ec586f9ed888a57e60bca05ab1ed468b8e12e12b5ed473d381d75b05ddbb1de6",
-  "size": 25050926,
-  "notes": "صوت من قناة أخرى: أزرار ضبط أوضح بالكلام بدل الأرقام، مع حالة الضبط التلقائي. والفئة المقفولة المدموجة في فئة مفتوحة لا تظهر إلا بعد الرمز.",
+  "versionCode": 129,
+  "versionName": "1.0.0-build129",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build129-32bit.apk",
+  "sha256": "5c1f7dd3b81b4909f7dde467608c44b33c03460e2eb8ab07b12eb751dc753f45",
+  "size": 25059094,
+  "notes": "صف «البلاد» في الرئيسية. نتفليكس وباقي المنصات تفتح فورًا وبصفوف أكثر (أنواع وبلاد وعقود). كروت «مسلسلات/أفلام فلان» تكبر عند الوقوف عليها. إزالة علامة AWAM من التشغيل. والتركيز لا يضيع في البحث.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
