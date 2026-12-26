@@ -1,10 +1,10 @@
 {
-  "versionCode": 131,
-  "versionName": "1.0.0-build131",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build131-32bit.apk",
-  "sha256": "b44078311bd1f1ed0799bfae3c3b5b65340f887e373529dd1fd2c514d9ca0f02",
-  "size": 25069662,
-  "notes": "إصلاح تعليق طويل عند فتح «تلفزيون مباشر» مع القوائم الكبيرة، وإصلاح إغلاق مفاجئ في الرئيسية، وطريقة اتصال بديلة للسيرفرات التي تحمّل القوائم وترفض تشغيل القنوات.",
+  "versionCode": 132,
+  "versionName": "1.0.0-build132",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build132-32bit.apk",
+  "sha256": "7cef2d34c5ae7009a0cb94e18d9d8348183da70673febeab4095417d652b79e6",
+  "size": 25090710,
+  "notes": "أداة «مقارنة مع TiviMate» في الإعدادات ← متقدم، لمعرفة سبب عدم عمل بعض القوائم هنا. أداة تشخيص مؤقتة ولا تغيّر التشغيل.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
