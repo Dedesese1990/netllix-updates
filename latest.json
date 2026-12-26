@@ -1,10 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "1.0.0-build129",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build129-32bit.apk",
-  "sha256": "5c1f7dd3b81b4909f7dde467608c44b33c03460e2eb8ab07b12eb751dc753f45",
-  "size": 25059094,
-  "notes": "صف «البلاد» في الرئيسية. نتفليكس وباقي المنصات تفتح فورًا وبصفوف أكثر (أنواع وبلاد وعقود). كروت «مسلسلات/أفلام فلان» تكبر عند الوقوف عليها. إزالة علامة AWAM من التشغيل. والتركيز لا يضيع في البحث.",
+  "versionCode": 130,
+  "versionName": "1.0.0-build130",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build130-32bit.apk",
+  "sha256": "c9b3ef091e333783ee0c160de5e56e4a0c431a144a1200fbec7c15c96a2fa18b",
+  "size": 25070610,
+  "notes": "المحطات الصوتية تعمل، و«توكن صوتيات انيس» في إضافة القوائم. صفحة الموبايل: ترتيب الصفوف وكل التعديلات تُنفَّذ على التلفزيون كما هي، وأسباب فشل القوائم واضحة. وسجل أوضح للقنوات التي يرفضها السيرفر.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
