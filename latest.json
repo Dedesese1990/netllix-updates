@@ -1,10 +1,10 @@
 {
-  "versionCode": 130,
-  "versionName": "1.0.0-build130",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build130-32bit.apk",
-  "sha256": "c9b3ef091e333783ee0c160de5e56e4a0c431a144a1200fbec7c15c96a2fa18b",
-  "size": 25070610,
-  "notes": "المحطات الصوتية تعمل، و«توكن صوتيات انيس» في إضافة القوائم. صفحة الموبايل: ترتيب الصفوف وكل التعديلات تُنفَّذ على التلفزيون كما هي، وأسباب فشل القوائم واضحة. وسجل أوضح للقنوات التي يرفضها السيرفر.",
+  "versionCode": 131,
+  "versionName": "1.0.0-build131",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build131-32bit.apk",
+  "sha256": "b44078311bd1f1ed0799bfae3c3b5b65340f887e373529dd1fd2c514d9ca0f02",
+  "size": 25069662,
+  "notes": "إصلاح تعليق طويل عند فتح «تلفزيون مباشر» مع القوائم الكبيرة، وإصلاح إغلاق مفاجئ في الرئيسية، وطريقة اتصال بديلة للسيرفرات التي تحمّل القوائم وترفض تشغيل القنوات.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
