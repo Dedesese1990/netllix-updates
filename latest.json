@@ -1,10 +1,10 @@
 {
-  "versionCode": 132,
-  "versionName": "1.0.0-build132",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build132-32bit.apk",
-  "sha256": "7cef2d34c5ae7009a0cb94e18d9d8348183da70673febeab4095417d652b79e6",
-  "size": 25090710,
-  "notes": "أداة «مقارنة مع TiviMate» في الإعدادات ← متقدم، لمعرفة سبب عدم عمل بعض القوائم هنا. أداة تشخيص مؤقتة ولا تغيّر التشغيل.",
+  "versionCode": 133,
+  "versionName": "1.0.0-build133",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build133-32bit.apk",
+  "sha256": "a54a5c7c434cac9d5c718e930b6613b19590018209b902a87f6dd20d5ac7f2d7",
+  "size": 25091634,
+  "notes": "محاولة إصلاح للقوائم التي تُحمَّل ولا تعمل قنواتها (حدّث القائمة مرة بعد التثبيت)، وتحسين أداة «مقارنة مع TiviMate».",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
