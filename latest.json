@@ -1,10 +1,10 @@
 {
-  "versionCode": 133,
-  "versionName": "1.0.0-build133",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build133-32bit.apk",
-  "sha256": "a54a5c7c434cac9d5c718e930b6613b19590018209b902a87f6dd20d5ac7f2d7",
-  "size": 25091634,
-  "notes": "محاولة إصلاح للقوائم التي تُحمَّل ولا تعمل قنواتها (حدّث القائمة مرة بعد التثبيت)، وتحسين أداة «مقارنة مع TiviMate».",
+  "versionCode": 135,
+  "versionName": "1.0.0-build135",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build135-32bit.apk",
+  "sha256": "ce0332a505afb81ee7fc5c4c15ecf7f2bd81a720e1592695310cb6cb03a5f6eb",
+  "size": 25180850,
+  "notes": "أعلام البلاد، و«البلاد» منفصلة عن «الأنواع» في التخصيص، وصفوف كثيرة داخل البلاد والأنواع. الصوت من قناة أخرى: مزامنة تلقائية أدق، والصوت المحفوظ يعمل وحده مع قناته. المفضلة تبقى مفتوحة عند الضغط على OK. إصلاح إضافة صوتيات أنيس، وظهور صفوف الرائج عند أول فتح للأفلام والمسلسلات.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
