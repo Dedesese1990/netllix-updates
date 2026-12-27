@@ -1,10 +1,10 @@
 {
-  "versionCode": 136,
-  "versionName": "1.0.0-build136",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build136-32bit.apk",
-  "sha256": "aad24dd9c0b17d4f5bf325130bfa8c9551e33eb6270f7fe2ae1f4a59ffcd319c",
-  "size": 25182518,
-  "notes": "الصوت من قناة أخرى: الضبط التلقائي يقيس الآن صوت القنوات التي ترسل صوت Dolby إلى التلفزيون مباشرة، وكان يفشل معها دائمًا.",
+  "versionCode": 137,
+  "versionName": "1.0.0-build137",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build137-32bit.apk",
+  "sha256": "faf21fd98f848ccda8f59bfd80882ac04906b61753678b0d52cf7633931fbf84",
+  "size": 25200630,
+  "notes": "ترتيب البلاد والأنواع من الصف نفسه: ضغط مطوّل ثم «اجعله أول الصف» أو «تحريك». وزر «ضبط بضغطتين» للصوت من قناة أخرى حين يتعذّر الضبط التلقائي.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
