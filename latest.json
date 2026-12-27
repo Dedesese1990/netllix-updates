@@ -1,10 +1,10 @@
 {
-  "versionCode": 135,
-  "versionName": "1.0.0-build135",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build135-32bit.apk",
-  "sha256": "ce0332a505afb81ee7fc5c4c15ecf7f2bd81a720e1592695310cb6cb03a5f6eb",
-  "size": 25180850,
-  "notes": "أعلام البلاد، و«البلاد» منفصلة عن «الأنواع» في التخصيص، وصفوف كثيرة داخل البلاد والأنواع. الصوت من قناة أخرى: مزامنة تلقائية أدق، والصوت المحفوظ يعمل وحده مع قناته. المفضلة تبقى مفتوحة عند الضغط على OK. إصلاح إضافة صوتيات أنيس، وظهور صفوف الرائج عند أول فتح للأفلام والمسلسلات.",
+  "versionCode": 136,
+  "versionName": "1.0.0-build136",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build136-32bit.apk",
+  "sha256": "aad24dd9c0b17d4f5bf325130bfa8c9551e33eb6270f7fe2ae1f4a59ffcd319c",
+  "size": 25182518,
+  "notes": "الصوت من قناة أخرى: الضبط التلقائي يقيس الآن صوت القنوات التي ترسل صوت Dolby إلى التلفزيون مباشرة، وكان يفشل معها دائمًا.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
