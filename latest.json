@@ -1,10 +1,10 @@
 {
-  "versionCode": 139,
-  "versionName": "1.0.0-build139",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build139-32bit.apk",
-  "sha256": "049dd3bf084e108eeb13a0f0e1f4ca632f3cf0f0a5b2c7c3e9ea3a74bc3d4138",
-  "size": 25252262,
-  "notes": "الرياضة: كرة اليد، وقنوات المباراة بالأعلى جودة أولًا مع اختيار السيرفر، والبحث عن القنوات الناقلة، وإصلاح المباراة المعلّقة «مباشر».",
+  "versionCode": 140,
+  "versionName": "1.0.0-build140",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build140-32bit.apk",
+  "sha256": "51ef1db319cb731aa305b3508051a076a6325d803b8d4d9447ee5061f60878b2",
+  "size": 25256702,
+  "notes": "مزامنة صوت القناة الأخرى: تأخير فوري حتى 120 ثانية، وضبط تلقائي أدق يعتمد على صوت الجمهور.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
