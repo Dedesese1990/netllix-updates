@@ -1,10 +1,10 @@
 {
-  "versionCode": 137,
-  "versionName": "1.0.0-build137",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build137-32bit.apk",
-  "sha256": "faf21fd98f848ccda8f59bfd80882ac04906b61753678b0d52cf7633931fbf84",
-  "size": 25200630,
-  "notes": "ترتيب البلاد والأنواع من الصف نفسه: ضغط مطوّل ثم «اجعله أول الصف» أو «تحريك». وزر «ضبط بضغطتين» للصوت من قناة أخرى حين يتعذّر الضبط التلقائي.",
+  "versionCode": 138,
+  "versionName": "1.0.0-build138",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build138-32bit.apk",
+  "sha256": "98ebf2abad482b73ce75b5d6a05606870c301d33da8955b8033d941bac0bc431",
+  "size": 25216078,
+  "notes": "كل مواسم المسلسل تظهر، والموسم الناقص يعمل من قوائمك الأخرى إن وُجد، وغير الموجود يظهر «غير متوفر».",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
