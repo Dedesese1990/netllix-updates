@@ -1,10 +1,10 @@
 {
-  "versionCode": 138,
-  "versionName": "1.0.0-build138",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build138-32bit.apk",
-  "sha256": "98ebf2abad482b73ce75b5d6a05606870c301d33da8955b8033d941bac0bc431",
-  "size": 25216078,
-  "notes": "كل مواسم المسلسل تظهر، والموسم الناقص يعمل من قوائمك الأخرى إن وُجد، وغير الموجود يظهر «غير متوفر».",
+  "versionCode": 139,
+  "versionName": "1.0.0-build139",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build139-32bit.apk",
+  "sha256": "049dd3bf084e108eeb13a0f0e1f4ca632f3cf0f0a5b2c7c3e9ea3a74bc3d4138",
+  "size": 25252262,
+  "notes": "الرياضة: كرة اليد، وقنوات المباراة بالأعلى جودة أولًا مع اختيار السيرفر، والبحث عن القنوات الناقلة، وإصلاح المباراة المعلّقة «مباشر».",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
