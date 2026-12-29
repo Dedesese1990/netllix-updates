@@ -1,10 +1,10 @@
 {
-  "versionCode": 141,
-  "versionName": "1.0.0-build141",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build141-32bit.apk",
-  "sha256": "2c30a8a125c0ff937ad84bf59a874b4452373798731fc20ac809008a21351c85",
-  "size": 25259266,
-  "notes": "التركيز لا يخرج من نافذة المباراة عند اختيار السيرفر، ولا ينزل وحده من شريط التنقل. وإصلاح تعليق نادر في صوت القناة الأخرى.",
+  "versionCode": 142,
+  "versionName": "1.0.0-build142",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build142-32bit.apk",
+  "sha256": "305b16321ca831fa1adf61653d0d454d1b1150ecb1c521c80e15048ce7a74913",
+  "size": 25259682,
+  "notes": "الرجوع من القناة يكمل حتى لو حصل خطأ أثناء إغلاق المشغّل.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
