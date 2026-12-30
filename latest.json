@@ -1,10 +1,10 @@
 {
-  "versionCode": 143,
-  "versionName": "1.0.0-build143",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build143-32bit.apk",
-  "sha256": "80cd0e094c625203708033ac37f72e90b86a6b3f56555f1270795b399e2a69c7",
-  "size": 25262418,
-  "notes": "مزامنة الصوت التلقائية: كانت ترفض التطابق الصحيح أحيانًا، أو تبدأ من جديد مع كل تقطيع في البث فلا تنتهي. وكل محاولة تكتب سببها في السجل.",
+  "versionCode": 144,
+  "versionName": "1.0.0-build144",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build144-32bit.apk",
+  "sha256": "e4d0c5a48728ff3f6a668b4784cab5164395375e062f45147725c009cc8ed558",
+  "size": 25266934,
+  "notes": "مزامنة صوت القناة الأخرى أدق: تقارن موجة الصوت نفسها فتجد الجمهور الخافت تحت المعلّقين، وتراجع نفسها بعد الضبط. ولا تظهر كلمة «مضبوط» قبل أن يكتمل الضبط.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
