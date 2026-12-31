@@ -1,10 +1,10 @@
 {
-  "versionCode": 144,
-  "versionName": "1.0.0-build144",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build144-32bit.apk",
-  "sha256": "e4d0c5a48728ff3f6a668b4784cab5164395375e062f45147725c009cc8ed558",
-  "size": 25266934,
-  "notes": "مزامنة صوت القناة الأخرى أدق: تقارن موجة الصوت نفسها فتجد الجمهور الخافت تحت المعلّقين، وتراجع نفسها بعد الضبط. ولا تظهر كلمة «مضبوط» قبل أن يكتمل الضبط.",
+  "versionCode": 145,
+  "versionName": "1.0.0-build145",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build145-32bit.apk",
+  "sha256": "dbaacc3e9956a2ed009b41129f89a8fb24c8ea7239e2e67c94bdaf0c8c78e28a",
+  "size": 25269846,
+  "notes": "مراجعة كاملة لمزامنة صوت القناة الأخرى: يعيد القياس فورًا إذا انقطع البث وعاد، ومطابقة أقوى تجمع الدليل من التسجيل كله، ولا يحفظ رقمًا قبل تأكيده.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
