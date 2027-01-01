@@ -1,10 +1,10 @@
 {
-  "versionCode": 147,
-  "versionName": "1.0.0-build147",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build147-32bit.apk",
-  "sha256": "0284458fe4242913f6f0f8c967eb2fe0d829850232db17ac1b656aabfd8444f4",
-  "size": 25269662,
-  "notes": "الحلقة التالية والسابقة صارتا تحت زر التشغيل مباشرة: «أسفل» من التشغيل يذهب إلى الحلقة التالية.",
+  "versionCode": 148,
+  "versionName": "1.0.0-build148",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build148-32bit.apk",
+  "sha256": "93564faff94e11d4a52fd408f062869ca04e317f4f7d41e3a09f9e33e48ec781",
+  "size": 25271518,
+  "notes": "إصلاح الصف العلوي: التركيز لا يضيع بعد OK من «المزيد» وقائمة الملف الشخصي، ولا عند فتح «مباشر» و«رياضة» من صفحة فيلم.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
