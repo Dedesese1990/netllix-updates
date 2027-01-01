@@ -1,10 +1,10 @@
 {
-  "versionCode": 146,
-  "versionName": "1.0.0-build146",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build146-32bit.apk",
-  "sha256": "afadb2841d3f3bce5dfa1e44724d4458132cf4ed038797935efb59b93f9ff881",
-  "size": 25270558,
-  "notes": "لوحات المشغّل (الترجمة والصوت والمصادر والإعدادات) أصغر ومتناسقة والنص العربي يمينًا، و«صوت من قناة أخرى» أصغر وكل قناة في سطر واحد.",
+  "versionCode": 147,
+  "versionName": "1.0.0-build147",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build147-32bit.apk",
+  "sha256": "0284458fe4242913f6f0f8c967eb2fe0d829850232db17ac1b656aabfd8444f4",
+  "size": 25269662,
+  "notes": "الحلقة التالية والسابقة صارتا تحت زر التشغيل مباشرة: «أسفل» من التشغيل يذهب إلى الحلقة التالية.",
   "minSdk": 26,
   "abi": "armeabi-v7a"
 }
