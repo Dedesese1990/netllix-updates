@@ -1,17 +1,17 @@
 {
-  "versionCode": 150,
-  "versionName": "1.0.0-build150",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build150-32bit.apk",
-  "sha256": "0885dfa556531be95a342ed23f40bb3ff7bba3cfbd76a63a7f2bb9445243321b",
-  "size": 25294614,
-  "notes": "الحساب ينتقل بكل ما فيه بين أجهزتك: الجهاز الجديد يأخذ القوائم والإضافات وحده، وأي تغيير أو حذف على جهاز يصل لبقية الأجهزة. سجل المشاهدة وإعدادات الشاشة والمشغّل لكل جهاز.",
+  "versionCode": 151,
+  "versionName": "1.0.0-build151",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build151-32bit.apk",
+  "sha256": "66c019d8731a3800ec3832241ba23ab07b512a58acbe87bc42e76ef2a5e8b807",
+  "size": 25294894,
+  "notes": "الدخول بحسابك فقط يفتح كل بياناتك على أي جهاز وعلى صفحة الموبايل بلا باسورد تشفير. صفحة الموبايل بشكل جديد (غامق وفاتح).",
   "minSdk": 26,
   "abi": "armeabi-v7a",
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build150-64bit.apk",
-      "sha256": "e6533edc98b660c486d6eae65d4f308487f40be107fb47ec68f7c797d2597865",
-      "size": 26493840
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build151-64bit.apk",
+      "sha256": "c4f9f85e6414f5bc76f354d9066c189d213d4e37f63d4f3024ef552300da58b4",
+      "size": 26494120
     }
   }
 }
