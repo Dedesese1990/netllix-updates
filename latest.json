@@ -6,5 +6,12 @@
   "size": 25271518,
   "notes": "إصلاح الصف العلوي: التركيز لا يضيع بعد OK من «المزيد» وقائمة الملف الشخصي، ولا عند فتح «مباشر» و«رياضة» من صفحة فيلم.",
   "minSdk": 26,
-  "abi": "armeabi-v7a"
+  "abi": "armeabi-v7a",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build148-64bit.apk",
+      "sha256": "910dea301ef230a34477d189211b169b753cf7d4a13d51deeda3107f944513c4",
+      "size": 26470744
+    }
+  }
 }
