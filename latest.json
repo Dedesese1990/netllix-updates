@@ -1,17 +1,17 @@
 {
-  "versionCode": 148,
-  "versionName": "1.0.0-build148",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build148-32bit.apk",
-  "sha256": "93564faff94e11d4a52fd408f062869ca04e317f4f7d41e3a09f9e33e48ec781",
-  "size": 25271518,
-  "notes": "إصلاح الصف العلوي: التركيز لا يضيع بعد OK من «المزيد» وقائمة الملف الشخصي، ولا عند فتح «مباشر» و«رياضة» من صفحة فيلم.",
+  "versionCode": 149,
+  "versionName": "1.0.0-build149",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build149-32bit.apk",
+  "sha256": "2b1d4fd221021ca1eea0ef291f3fa55324fdddb1bae681cba755fc0c22cac8ee",
+  "size": 25274890,
+  "notes": "اللمس على التابلت: السحب بالإصبع يحرّك الرئيسية والأفلام والمسلسلات وصفحة التفاصيل، ولمسة الملصق تفتحه هو نفسه، والسحب الأفقي يحرّك الصف.",
   "minSdk": 26,
   "abi": "armeabi-v7a",
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build148-64bit.apk",
-      "sha256": "910dea301ef230a34477d189211b169b753cf7d4a13d51deeda3107f944513c4",
-      "size": 26470744
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build149-64bit.apk",
+      "sha256": "bd008dd74086b199ab6ffbc1e3336f9f12407b153680cb951fd61cda6168c030",
+      "size": 26474120
     }
   }
 }
