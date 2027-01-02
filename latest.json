@@ -1,17 +1,17 @@
 {
-  "versionCode": 154,
-  "versionName": "1.0.0-build154",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build154-32bit.apk",
-  "sha256": "9cf4d6cc726f3fbcc68ed54264576431bd1659fcca0e4b3fa48a3854a43b85ed",
-  "size": 25317706,
-  "notes": "المنصات مجموعة تُدار من الموبايل (ترتيب بالسحب، مفعّل/متاح، إضافة منصات، ترتيب الصفوف) + إصلاح «محتاج اتصال بالإنترنت» بعد الربط",
+  "versionCode": 155,
+  "versionName": "1.0.0-build155",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build155-32bit.apk",
+  "sha256": "4f9eaa3eccbd8b6f9793acef6b96b7439bae915945d5217421ed6dbcba31a2ba",
+  "size": 25317642,
+  "notes": "زر التشغيل في المشغّل أبيض عند التركيز فقط وكلمات أصغر تحته + اللمس يفتح خانة البحث وخانات الكتابة على التاب",
   "minSdk": 26,
   "abi": "armeabi-v7a",
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build154-64bit.apk",
-      "sha256": "93ab09add3f3c055cef7f7e0dab102af2cee09da8bc3dc2cae9c251cbc68bc1c",
-      "size": 26516936
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build155-64bit.apk",
+      "sha256": "1f527c4d441444ebb5dd0192489890be2c9e40152d7c24f2ecbdfbd3ed2e22c4",
+      "size": 26516868
     }
   }
 }
