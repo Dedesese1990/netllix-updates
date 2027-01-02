@@ -1,17 +1,17 @@
 {
-  "versionCode": 151,
-  "versionName": "1.0.0-build151",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build151-32bit.apk",
-  "sha256": "66c019d8731a3800ec3832241ba23ab07b512a58acbe87bc42e76ef2a5e8b807",
-  "size": 25294894,
-  "notes": "الدخول بحسابك فقط يفتح كل بياناتك على أي جهاز وعلى صفحة الموبايل بلا باسورد تشفير. صفحة الموبايل بشكل جديد (غامق وفاتح).",
+  "versionCode": 152,
+  "versionName": "1.0.0-build152",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build152-32bit.apk",
+  "sha256": "2c223f9b18665d64da8cf66ce44d11af783d37387de01e0b46a365514df265f1",
+  "size": 25296034,
+  "notes": "الفيلم لا يبقى على «جارٍ التحميل» للأبد (مهلة فتح وتجربة مصدر آخر)، قايمة القنوات يمين/يسار بلا تأخير ولا نط، وإصلاح تجمّد بعد فتح التطبيق.",
   "minSdk": 26,
   "abi": "armeabi-v7a",
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build151-64bit.apk",
-      "sha256": "c4f9f85e6414f5bc76f354d9066c189d213d4e37f63d4f3024ef552300da58b4",
-      "size": 26494120
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build152-64bit.apk",
+      "sha256": "900910e9a7919d3590074ca0556ba42903871786569415fc297045217ac4cb1e",
+      "size": 26495264
     }
   }
 }
