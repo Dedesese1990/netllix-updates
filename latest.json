@@ -1,17 +1,17 @@
 {
-  "versionCode": 153,
-  "versionName": "1.0.0-build153",
-  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build153-32bit.apk",
-  "sha256": "9a41628a67724c8a766527464d0b2bda7fbe77aaf85cfaa64cbd24984636abe4",
-  "size": 25310298,
-  "notes": "صفوف جديدة للرئيسية تُضاف من صفحة الموبايل (منصات، أنواع، رائج، TMDB مخصّص…)، وإضافة المفاتيح من الموبايل، وصفحة الموبايل بقائمة جديدة وخط التطبيق.",
+  "versionCode": 154,
+  "versionName": "1.0.0-build154",
+  "apk": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build154-32bit.apk",
+  "sha256": "9cf4d6cc726f3fbcc68ed54264576431bd1659fcca0e4b3fa48a3854a43b85ed",
+  "size": 25317706,
+  "notes": "المنصات مجموعة تُدار من الموبايل (ترتيب بالسحب، مفعّل/متاح، إضافة منصات، ترتيب الصفوف) + إصلاح «محتاج اتصال بالإنترنت» بعد الربط",
   "minSdk": 26,
   "abi": "armeabi-v7a",
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build153-64bit.apk",
-      "sha256": "b011eba1499ec8ed3ec116f6a9eb680016ab17794596c9221ea17045a62d1bd6",
-      "size": 26509524
+      "url": "https://raw.githubusercontent.com/Dedesese1990/netllix-updates/main/apk/Netllix-build154-64bit.apk",
+      "sha256": "93ab09add3f3c055cef7f7e0dab102af2cee09da8bc3dc2cae9c251cbc68bc1c",
+      "size": 26516936
     }
   }
 }
